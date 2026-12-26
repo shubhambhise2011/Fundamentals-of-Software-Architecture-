@@ -1,13 +1,7 @@
 # Fundamentals of Software Architecture — Book Notes
 
-Personal notes and learning summaries from *Fundamentals of Software Architecture* by Mark Richards and Neal Ford.
+This repository contains my personal notes and learning summaries while reading *Fundamentals of Software Architecture* by Mark Richards and Neal Ford.
 
-This repository is a living set of notes created while reading the book. The content and organisation will evolve as the reading progresses.
+The goal is to capture and organise the concepts, examples, and case studies from the book in a form that is easy to understand, revisit, and use for future reference.
 
-## Purpose
-
-- Capture important software architecture concepts.
-- Record explanations, examples, and practical takeaways.
-- Build a concise reference for future revision.
-
-Notes will be added incrementally based on the reading and discussion.
+The book uses two recurring case studies (katas)—**Silicon Sandwiches** and **Going, Going, Gone**—to explain and explore different software architecture concepts. Notes for each case study will be maintained separately and expanded as the reading progresses.
