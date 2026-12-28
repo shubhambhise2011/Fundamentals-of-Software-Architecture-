@@ -10,14 +10,14 @@ Each service owns one part of the auction. Services with data to keep have their
 
 #### Services
 
-- **Auction Session:** manages the workflow of an auction, such as opening it, moving to the next item, and closing it.
-- **Auctioneer Capture:** captures the bids the auctioneer enters for people in the room. It is separate from Bid Capture because the two have different architecture characteristics.
-- **Bid Capture:** captures bids from online bidders and passes them on. It stores nothing itself.
-- **Bid Streamer:** streams accepted bids back to the bidders and the auctioneer. It has its own database.
-- **Bid Tracker:** brings the online bids and the auctioneer's bids together into one record of the auction. It has its own database.
-- **Payment:** handles payment after the auction is completed, through a third-party provider. It has its own database.
-- **Video Capture:** takes in the live video from the camera.
-- **Video Streamer:** streams the live video to the online bidders.
+- **Auction Session:** manages the workflow of individual auctions.
+- **Auctioneer Capture:** captures bids for the auctioneer. It is separate from Bid Capture because the two have quite different architecture characteristics.
+- **Bid Capture:** captures bids from online bidders and sends them asynchronously to Bid Tracker. It needs no database because it only passes the bids along.
+- **Bid Streamer:** streams the bids back to online participants in a fast, read-only stream. In the diagram it also feeds the auctioneer. It has its own database.
+- **Bid Tracker:** combines the bids from Auctioneer Capture and Bid Capture and puts them in order, as close to real time as possible. Message queues in front of it act as buffers, because the two sources send bids at very different rates. It has its own database.
+- **Payment:** a third-party payment provider that handles payment information after Auction Session completes the auction.
+- **Video Capture:** captures the video stream of the live auction.
+- **Video Streamer:** streams the auction video to online bidders.
 
 #### How the API layer talks to the services
 
@@ -59,7 +59,7 @@ Example: Asha bids 5,000 on item 42. The API layer publishes this message, and B
 { "auctionId": 42, "bidder": "Asha", "amount": 5000, "time": "10:15:02" }
 ```
 
-If 1,000 people bid in the same second, the messages line up in the queue and Bid Capture works through them. With REST, all 1,000 callers would be waiting at once. Auctioneer Capture works the same way for bids made in the room.
+If 1,000 people bid in the same second, the messages line up in the queue and Bid Capture works through them. With REST, all 1,000 callers would be waiting at once. Auctioneer Capture works the same way for the auctioneer's bids.
 
 ##### BLS: keep sending updates
 
@@ -75,7 +75,7 @@ Example: after Asha's bid, Bid Streamer sends the new price to everyone.
 
 Video Streamer does the same with the live video.
 
-> **To check:** I could not find a definition of "BLS". It may be a misprint of HLS (HTTP Live Streaming), which sends video as a series of small files over HTTP. The explanation above relies only on the arrows and the service names.
+> **To check:** the figure uses "BLS", but the service descriptions on page 369 do not explain it. It may be a misprint of HLS (HTTP Live Streaming), which sends video as a series of small files over HTTP. The explanation above relies only on the arrows and the service names.
 
 ##### RTP: live media with little delay
 
@@ -91,13 +91,19 @@ packet 103  time 40 ms  part of frame 2
 
 If packet 102 is lost, the video may flicker for a moment and then carry on. For live video, that is better than pausing to send it again.
 
+#### Why the services use message queues
+
+The design uses both synchronous and asynchronous communication. Asynchronous communication is there mainly because the services have different operational characteristics, such as how fast each one can work.
+
+The book's example is Payment. Suppose it can process only one payment every 500 ms, and many auctions end at the same time. With synchronous calls, the waiting services would hit timeouts and other reliability problems. With a queue, the payments wait their turn. For example, 20 payments arriving together would take about 10 seconds to clear, and none would be lost to a timeout.
+
 #### One bid from start to finish
 
 1. Asha places a bid, and the API layer sends it to Bid Capture over AMQP.
 2. Bid Capture sends the bid to Bid Streamer, and through a queue to Bid Tracker.
 3. Bid Streamer sends the new price back through the API layer to the bidders and the auctioneer.
-4. Bid Tracker records the bid alongside the bids from the room.
-5. When the auction ends, Bid Tracker passes the result through a queue to Payment.
+4. Bid Tracker puts the bid in order with the bids from Auctioneer Capture.
+5. After Auction Session completes the auction, Bid Tracker passes the payment information through a queue to Payment.
 
 #### Key observation
 
