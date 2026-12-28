@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1060" viewBox="0 0 1180 1060" role="img" aria-label="Microservices architecture for Going, Going, Gone">
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#25212a}.t{font-size:20px;font-weight:bold}.h{font-size:16px;font-weight:bold}.b{font-size:14px}.p{font-size:14px;font-style:italic}.w{font-size:14px;fill:#fff}
+.box{fill:#f3d9e1;stroke:#6b3548;stroke-width:2}.panel{fill:#d9b6c1;stroke:#6b3548;stroke-width:2}.dark{fill:#6b3548;stroke:#25212a;stroke-width:2}.fig{fill:#6b3548;stroke:#fff;stroke-width:2}
+.edge{fill:none;stroke:#6b3548;stroke-width:2;marker-end:url(#a)}.both{marker-start:url(#a)}.dash{stroke-dasharray:6 5}
+</style><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#6b3548"/></marker></defs>
+<rect width="1180" height="1060" fill="#fff"/>
+<text x="590" y="35" text-anchor="middle" class="t">Microservices — Going, Going, Gone</text>
+<text x="305" y="72" text-anchor="middle" class="h">Auctioneer</text>
+<text x="525" y="72" text-anchor="middle" class="h">Bidders</text>
+<text x="1065" y="72" text-anchor="middle" class="h">Video camera</text>
+<g class="fig"><path d="M286 138V128Q286 115 305 115T324 128V138Z"/><circle cx="305" cy="104" r="12"/></g>
+<g class="fig"><path d="M466 130V120Q466 107 485 107T504 120V130Z"/><circle cx="485" cy="96" r="12"/></g>
+<g class="fig"><path d="M506 130V120Q506 107 525 107T544 120V130Z"/><circle cx="525" cy="96" r="12"/></g>
+<g class="fig"><path d="M546 130V120Q546 107 565 107T584 120V130Z"/><circle cx="565" cy="96" r="12"/></g>
+<g class="fig"><path d="M486 142V132Q486 119 505 119T524 132V142Z"/><circle cx="505" cy="108" r="12"/></g>
+<g class="fig"><path d="M526 142V132Q526 119 545 119T564 132V142Z"/><circle cx="545" cy="108" r="12"/></g>
+<g class="dark"><rect x="1032" y="94" width="46" height="34" rx="5"/><path d="M1078 106L1098 96V126L1078 116Z"/></g><circle cx="1048" cy="111" r="8" fill="#fff"/>
+<rect x="20" y="225" width="1140" height="115" rx="8" fill="#f7e9ed" stroke="#6b3548" stroke-width="2"/>
+<text x="210" y="297" text-anchor="middle" class="h">API Layer</text>
+<path class="edge both" d="M115 270V185H280V150"/>
+<path class="edge both" d="M305 270V150"/>
+<path class="edge " d="M675 270V205H330V150"/>
+<path class="edge both" d="M495 270V150"/>
+<path class="edge " d="M695 270V187H525V150"/>
+<path class="edge " d="M875 270V169H555V150"/>
+<path class="edge " d="M1065 128V270"/>
+<rect class="panel" x="79" y="272" width="72" height="38"/>
+<rect class="panel" x="269" y="272" width="72" height="38"/>
+<rect class="panel" x="459" y="272" width="72" height="38"/>
+<rect class="panel" x="649" y="272" width="72" height="38"/>
+<rect class="panel" x="839" y="272" width="72" height="38"/>
+<rect class="panel" x="1029" y="272" width="72" height="38"/>
+<path class="edge both" d="M115 312V408"/>
+<text x="125" y="374" text-anchor="start" class="p">REST</text>
+<path class="edge dash" d="M305 312V408"/>
+<text x="315" y="374" text-anchor="start" class="p">AMQP</text>
+<path class="edge dash" d="M495 312V408"/>
+<text x="505" y="374" text-anchor="start" class="p">AMQP</text>
+<path class="edge " d="M685 410V312"/>
+<text x="695" y="374" text-anchor="start" class="p">BLS</text>
+<path class="edge " d="M875 410V312"/>
+<text x="885" y="374" text-anchor="start" class="p">BLS</text>
+<path class="edge " d="M1065 312V408"/>
+<text x="1075" y="374" text-anchor="start" class="p">RTP</text>
+<rect class="panel" x="32.5" y="410" width="165" height="150" rx="8"/>
+<text x="115" y="435" text-anchor="middle" class="h">Auction Session</text>
+<rect class="box" x="57" y="448" width="116" height="34"/>
+<text x="115" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="57" y="492" width="116" height="34"/>
+<text x="115" y="514" text-anchor="middle" class="b">Module</text>
+<rect class="panel" x="222.5" y="410" width="165" height="150" rx="8"/>
+<text x="305" y="435" text-anchor="middle" class="h">Auctioneer Capture</text>
+<rect class="box" x="247" y="448" width="116" height="34"/>
+<text x="305" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="247" y="492" width="116" height="34"/>
+<text x="305" y="514" text-anchor="middle" class="b">Module</text>
+<rect class="panel" x="412.5" y="410" width="165" height="150" rx="8"/>
+<text x="495" y="435" text-anchor="middle" class="h">Bid Capture</text>
+<rect class="box" x="437" y="448" width="116" height="34"/>
+<text x="495" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="437" y="492" width="116" height="34"/>
+<text x="495" y="514" text-anchor="middle" class="b">Module</text>
+<rect class="panel" x="602.5" y="410" width="165" height="230" rx="8"/>
+<text x="685" y="435" text-anchor="middle" class="h">Bid Streamer</text>
+<rect class="box" x="627" y="448" width="116" height="34"/>
+<text x="685" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="627" y="492" width="116" height="34"/>
+<text x="685" y="514" text-anchor="middle" class="b">Module</text>
+<path class="dark" d="M633 570V618A52 10 0 0 0 737 618V570"/><ellipse class="dark" cx="685" cy="570" rx="52" ry="10" style="stroke:#fff"/>
+<text x="685" y="606" text-anchor="middle" class="w">Database</text>
+<path class="edge both" d="M685 528V559"/>
+<rect class="panel" x="792.5" y="410" width="165" height="150" rx="8"/>
+<text x="875" y="435" text-anchor="middle" class="h">Video Streamer</text>
+<rect class="box" x="817" y="448" width="116" height="34"/>
+<text x="875" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="817" y="492" width="116" height="34"/>
+<text x="875" y="514" text-anchor="middle" class="b">Module</text>
+<rect class="panel" x="982.5" y="410" width="165" height="150" rx="8"/>
+<text x="1065" y="435" text-anchor="middle" class="h">Video Capture</text>
+<rect class="box" x="1007" y="448" width="116" height="34"/>
+<text x="1065" y="470" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="1007" y="492" width="116" height="34"/>
+<text x="1065" y="514" text-anchor="middle" class="b">Module</text>
+<rect class="panel" x="412.5" y="760" width="165" height="230" rx="8"/>
+<text x="495" y="785" text-anchor="middle" class="h">Bid Tracker</text>
+<rect class="box" x="437" y="798" width="116" height="34"/>
+<text x="495" y="820" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="437" y="842" width="116" height="34"/>
+<text x="495" y="864" text-anchor="middle" class="b">Module</text>
+<path class="dark" d="M443 920V968A52 10 0 0 0 547 968V920"/><ellipse class="dark" cx="495" cy="920" rx="52" ry="10" style="stroke:#fff"/>
+<text x="495" y="956" text-anchor="middle" class="w">Database</text>
+<path class="edge both" d="M495 878V909"/>
+<rect class="panel" x="982.5" y="760" width="165" height="230" rx="8"/>
+<text x="1065" y="785" text-anchor="middle" class="h">Payment</text>
+<rect class="box" x="1007" y="798" width="116" height="34"/>
+<text x="1065" y="820" text-anchor="middle" class="b">Module</text>
+<rect class="box" x="1007" y="842" width="116" height="34"/>
+<text x="1065" y="864" text-anchor="middle" class="b">Module</text>
+<path class="dark" d="M1013 920V968A52 10 0 0 0 1117 968V920"/><ellipse class="dark" cx="1065" cy="920" rx="52" ry="10" style="stroke:#fff"/>
+<text x="1065" y="956" text-anchor="middle" class="w">Database</text>
+<path class="edge both" d="M1065 878V909"/>
+<path class="edge dash" d="M115 560V893"/>
+<rect x="75" y="895" width="80" height="46" fill="#fff" stroke="#6b3548" stroke-width="2"/>
+<path class="edge " d="M83 907H147"/>
+<path class="dark" d="M89 917H141V933H89A5 8 0 0 1 89 917Z"/><ellipse cx="141" cy="925" rx="5" ry="8" fill="#fff" stroke="#25212a" stroke-width="2"/>
+<path class="edge dash" d="M155 918H411"/>
+<path class="edge dash" d="M290 560V788"/>
+<rect x="265" y="790" width="80" height="46" fill="#fff" stroke="#6b3548" stroke-width="2"/>
+<path class="edge " d="M273 802H337"/>
+<path class="dark" d="M279 812H331V828H279A5 8 0 0 1 279 812Z"/><ellipse cx="331" cy="820" rx="5" ry="8" fill="#fff" stroke="#25212a" stroke-width="2"/>
+<path class="edge dash" d="M345 813H411"/>
+<path class="edge dash" d="M330 790V710H685V642"/>
+<path class="edge dash" d="M480 560V608"/>
+<rect x="440" y="610" width="80" height="46" fill="#fff" stroke="#6b3548" stroke-width="2"/>
+<path class="edge " d="M448 622H512"/>
+<path class="dark" d="M454 632H506V648H454A5 8 0 0 1 454 632Z"/><ellipse cx="506" cy="640" rx="5" ry="8" fill="#fff" stroke="#25212a" stroke-width="2"/>
+<path class="edge dash" d="M480 656V758"/>
+<path class="edge dash" d="M535 560V585H601"/>
+<path class="edge dash" d="M1065 560V605H875V562"/>
+<path class="edge dash" d="M577.5 865H738"/>
+<rect x="740" y="842" width="80" height="46" fill="#fff" stroke="#6b3548" stroke-width="2"/>
+<path class="edge " d="M748 854H812"/>
+<path class="dark" d="M754 864H806V880H754A5 8 0 0 1 754 864Z"/><ellipse cx="806" cy="872" rx="5" ry="8" fill="#fff" stroke="#25212a" stroke-width="2"/>
+<path class="edge dash" d="M820 865H981"/>
+<path class="edge " d="M175 1032H225"/>
+<text x="235" y="1037" text-anchor="start" class="b">Direct call or stream</text>
+<path class="edge dash" d="M440 1032H490"/>
+<text x="500" y="1037" text-anchor="start" class="b">Asynchronous message</text>
+<rect x="720" y="1009" width="80" height="46" fill="#fff" stroke="#6b3548" stroke-width="2"/>
+<path class="edge " d="M728 1021H792"/>
+<path class="dark" d="M734 1031H786V1047H734A5 8 0 0 1 734 1031Z"/><ellipse cx="786" cy="1039" rx="5" ry="8" fill="#fff" stroke="#25212a" stroke-width="2"/>
+<text x="810" y="1037" text-anchor="start" class="b">Message queue</text>
+</svg>
