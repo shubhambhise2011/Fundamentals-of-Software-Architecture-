@@ -18,3 +18,10 @@ These tools check that the code follows an architectural decision. You write the
   - Checks rules about packages, classes, and layers. For example, the book tests that all shared services are in the services layer.
 - NetArchTest, for C# and other .NET code: https://oreil.ly/0J5fN
   - Does the same kind of job for .NET, and was inspired by ArchUnit. For example, it can check that presentation classes do not depend directly on the data layer.
+
+## Diagramming software architecture (page 401)
+
+- C4 Model by Simon Brown: https://c4model.com
+  - A simple way to draw a software system at four levels of detail: system context, containers, components, and code.
+- ArchiMate by The Open Group: https://oreil.ly/gbNQG
+  - A standard modelling language for enterprise architecture. It shows how business processes, applications, and infrastructure relate to each other.
