@@ -9,3 +9,12 @@
 - Markdown: https://markdownguide.org
 - ADR Tools by Nat Pryce: https://oreil.ly/6d8LN
 - ADR Tools examples by Micha Kops: https://oreil.ly/OgBZK
+
+## Checking architectural decisions automatically (near Figure 21-3)
+
+These tools check that the code follows an architectural decision. You write the rule as a unit test, and the test fails if someone breaks the rule. The book calls this kind of test a fitness function.
+
+- ArchUnit, for Java: https://archunit.org
+  - Checks rules about packages, classes, and layers. For example, the book tests that all shared services are in the services layer.
+- NetArchTest, for C# and other .NET code: https://oreil.ly/0J5fN
+  - Does the same kind of job for .NET, and was inspired by ArchUnit. For example, it can check that presentation classes do not depend directly on the data layer.
