@@ -37,7 +37,7 @@ These tools check that the code follows an architectural decision. You write the
 With this kind of cache, each service instance keeps a copy of the data in its own memory, and the caching product keeps all the copies in sync. In the book's example, Order Placement reads stock counts from its own copy instead of calling the Inventory service each time.
 
 - In-memory replicated cache: https://oreil.ly/LQNe4
-  - The book's link for more about this technique.
+  - A lesson by Mark Richards, one of the book's authors, on how a replicated cache works and how it differs from a distributed cache. It uses Apache Ignite as the example.
 - Apache Ignite: https://ignite.apache.org
   - A distributed database that works in memory and on disk. The book lists it as a product you can use for this kind of cache.
 - Hazelcast: https://hazelcast.com
