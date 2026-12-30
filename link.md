@@ -10,14 +10,20 @@
 - ADR Tools by Nat Pryce: https://oreil.ly/6d8LN
 - ADR Tools examples by Micha Kops: https://oreil.ly/OgBZK
 
-## Checking architectural decisions automatically (near Figure 21-3)
+## Checking architectural decisions automatically (near Figures 21-3 and 26-2)
 
-These tools check that the code follows an architectural decision. You write the rule as a unit test, and the test fails if someone breaks the rule. The book calls this kind of test a fitness function.
+These tools check that the code follows an architectural decision. You write the rule as a unit test, and the test fails if someone breaks the rule. The book calls this kind of test a fitness function. It also recommends these tools for keeping the source code in line with the logical architecture.
 
 - ArchUnit, for Java: https://archunit.org
   - Checks rules about packages, classes, and layers. For example, the book tests that all shared services are in the services layer.
-- NetArchTest, for C# and other .NET code: https://oreil.ly/0J5fN
+- ArchUnitNet, for C# and other .NET code: https://oreil.ly/qgPAf
+  - The .NET version of ArchUnit.
+- NetArchTest, for C# and other .NET code: https://oreil.ly/0J5fN (the book also gives https://oreil.ly/2ZX8p)
   - Does the same kind of job for .NET, and was inspired by ArchUnit. For example, it can check that presentation classes do not depend directly on the data layer.
+- PyTestArch, for Python: https://oreil.ly/NmRZI
+  - Checks rules about which modules are allowed to import each other.
+- TSArch, for TypeScript and JavaScript: https://oreil.ly/4Z8Ze
+  - Checks architecture rules as part of your unit tests.
 
 ## Diagramming software architecture (page 401)
 
