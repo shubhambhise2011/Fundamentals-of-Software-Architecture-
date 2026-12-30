@@ -51,3 +51,10 @@ The book mentions these two techniques for migrating a system in small steps. Th
   - An article by Martin Fowler. You build new parts next to the old system and move work over piece by piece, until the old system is no longer needed. This is less risky than rewriting everything at once.
 - Feature toggles: https://oreil.ly/dqpyK
   - Feature toggles, also called feature flags, let you switch a feature on or off without changing the code. The book's link opens the home page of a site about trunk-based development. The page on toggles is https://trunkbaseddevelopment.com/feature-flags/
+
+## Generative AI and architecture (page 484)
+
+- Langfuse: https://langfuse.com
+  - An open source tool for monitoring and testing applications that use large language models (LLMs). It records each prompt and result, and helps you compare quality, cost, and speed. The book suggests it for checking how accurate an LLM is and for comparing one LLM with another.
+- Copilot: https://oreil.ly/kaEdv
+  - Microsoft's AI assistant. The book gives it as an example of an LLM that can write source code for small, specific problems.
