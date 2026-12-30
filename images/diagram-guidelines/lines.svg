@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" role="img" aria-label="Arrows show direction. Solid lines mean synchronous communication and dotted lines mean asynchronous communication.">
+<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#25212a;font-size:18px}.h{font-size:20px;font-weight:bold}.s{font-size:16px}.i{font-style:italic;font-size:17px}.w{fill:#fff;font-weight:bold}.m{animation:3s ease-in-out infinite}.one{animation-name:one}.rt{animation-name:rt}@keyframes one{0%,10%{transform:translateX(0);opacity:0}20%{opacity:1}70%{opacity:1}80%,100%{transform:translateX(130px);opacity:0}}@keyframes rt{0%,8%{transform:translateX(0)}45%,55%{transform:translateX(130px)}92%,100%{transform:translateX(0)}}@media (prefers-reduced-motion:reduce){.m{animation:none}}</style>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#6b3548"/></marker>
+<filter id="d" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#6b3548" flood-opacity=".28"/></filter></defs>
+<rect x="1" y="1" width="678" height="398" rx="16" fill="#fdf7f9" stroke="#e3c9d2" stroke-width="2"/>
+<rect x="30" y="28" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="62.0" y="59.0" text-anchor="middle" class="" >A</text>
+<rect x="280" y="28" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="312.0" y="59.0" text-anchor="middle" class="" >B</text>
+<path d="M100 53H274" fill="none" stroke="#6b3548" stroke-width="3" marker-end="url(#a)"/>
+<text x="370" y="49" text-anchor="start" class="h" >One-way</text>
+<text x="370" y="72" text-anchor="start" class="s" >Information flows from A to B</text>
+<rect x="30" y="110" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="62.0" y="141.0" text-anchor="middle" class="" >A</text>
+<rect x="280" y="110" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="312.0" y="141.0" text-anchor="middle" class="" >B</text>
+<path d="M100 135H274" fill="none" stroke="#6b3548" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="370" y="131" text-anchor="start" class="h" >Two-way</text>
+<text x="370" y="154" text-anchor="start" class="s" >Information flows both ways</text>
+<path d="M30 187H650" stroke="#e3c9d2" stroke-width="2"/>
+<text x="30" y="220" text-anchor="start" class="i" >The common standard</text>
+<rect x="30" y="240" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="62.0" y="271.0" text-anchor="middle" class="" >A</text>
+<rect x="280" y="240" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="312.0" y="271.0" text-anchor="middle" class="" >B</text>
+<path d="M100 265H274" fill="none" stroke="#6b3548" stroke-width="3" marker-end="url(#a)"/>
+<circle class="m rt" cx="112" cy="265" r="8" fill="#e08a1e" stroke="#fff" stroke-width="2"/>
+<text x="370" y="261" text-anchor="start" class="h" >Solid = synchronous</text>
+<text x="370" y="284" text-anchor="start" class="s" >A waits for B to reply</text>
+<rect x="30" y="322" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="62.0" y="353.0" text-anchor="middle" class="" >A</text>
+<rect x="280" y="322" width="64" height="50" rx="6" fill="#f3d9e1" stroke="#6b3548" stroke-width="2.5" filter="url(#d)"/>
+<text x="312.0" y="353.0" text-anchor="middle" class="" >B</text>
+<path d="M100 347H274" fill="none" stroke="#6b3548" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round" marker-end="url(#a)"/>
+<circle class="m one" cx="112" cy="347" r="8" fill="#e08a1e" stroke="#fff" stroke-width="2"/>
+<text x="370" y="343" text-anchor="start" class="h" >Dotted = asynchronous</text>
+<text x="370" y="366" text-anchor="start" class="s" >A sends it and carries on</text>
+</svg>
