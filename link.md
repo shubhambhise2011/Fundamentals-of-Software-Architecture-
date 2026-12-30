@@ -42,3 +42,12 @@ With this kind of cache, each service instance keeps a copy of the data in its o
   - A distributed database that works in memory and on disk. The book lists it as a product you can use for this kind of cache.
 - Hazelcast: https://hazelcast.com
   - A platform that combines an in-memory data store with real-time stream processing. The book lists it for the same purpose.
+
+## Moving from one architecture to another (process and engineering practices)
+
+The book mentions these two techniques for migrating a system in small steps. They suit Agile teams, who get feedback quickly.
+
+- Strangler Pattern: https://oreil.ly/ZRpCc
+  - An article by Martin Fowler. You build new parts next to the old system and move work over piece by piece, until the old system is no longer needed. This is less risky than rewriting everything at once.
+- Feature toggles: https://oreil.ly/dqpyK
+  - Feature toggles, also called feature flags, let you switch a feature on or off without changing the code. The book's link opens the home page of a site about trunk-based development. The page on toggles is https://trunkbaseddevelopment.com/feature-flags/
