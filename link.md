@@ -52,9 +52,35 @@ The book mentions these two techniques for migrating a system in small steps. Th
 - Feature toggles: https://oreil.ly/dqpyK
   - Feature toggles, also called feature flags, let you switch a feature on or off without changing the code. The book's link opens the home page of a site about trunk-based development. The page on toggles is https://trunkbaseddevelopment.com/feature-flags/
 
-## Generative AI and architecture (page 484)
+## Generative AI and architecture (page 484 onwards)
 
 - Langfuse: https://langfuse.com
   - An open source tool for monitoring and testing applications that use large language models (LLMs). It records each prompt and result, and helps you compare quality, cost, and speed. The book suggests it for checking how accurate an LLM is and for comparing one LLM with another.
 - Copilot: https://oreil.ly/kaEdv
   - Microsoft's AI assistant. The book gives it as an example of an LLM that can write source code for small, specific problems.
+- Haiven by Thoughtworks: https://oreil.ly/7gW6M
+  - An AI assistant for software teams. The book's link now opens a general Thoughtworks page that does not mention Haiven. The project itself is at https://github.com/tw-haiven/haiven
+
+### What is Haiven?
+
+Most AI tools for developers help with writing code. Haiven helps a team with the work around the code, such as planning, design, and looking for security risks.
+
+It has three main parts:
+
+- **A web app** that the team runs in its own environment.
+- **An LLM** that the team chooses, from Azure, Google, or AWS.
+- **A knowledge pack**, which holds the team's own prompts and information about its domain. This lets the AI give answers that fit the team, not just general ones.
+
+**How it helps an architect:** the book says Haiven can read a picture of an architecture diagram and describe the whole architecture. You do not have to convert the diagram into a format such as XML first. You can then ask questions about it.
+
+For example, with the [Going, Going, Gone diagram](going-going-gone.md) (my own example, not from the book):
+
+1. You give Haiven the diagram.
+2. It describes the services, the queues, and how they connect.
+3. You ask, "Where could this slow down if many auctions end at once?"
+4. A useful answer would point to Payment, because it handles payments more slowly than they arrive.
+
+**Keep in mind:**
+
+- Thoughtworks calls Haiven a sandbox for trying out AI, not a finished product.
+- The authors found that LLMs rarely choose the right architecture style. Every choice is a trade-off, and an LLM does not know enough about your situation. Use a tool like this to understand and question a design, and make the decision yourself.
