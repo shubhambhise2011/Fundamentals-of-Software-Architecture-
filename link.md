@@ -84,3 +84,8 @@ For example, with the [Going, Going, Gone diagram](going-going-gone.md) (my own 
 
 - Thoughtworks calls Haiven a sandbox for trying out AI, not a finished product.
 - The authors found that LLMs rarely choose the right architecture style. Every choice is a trade-off, and an LLM does not know enough about your situation. Use a tool like this to understand and question a design, and make the decision yourself.
+
+## Practising architecture (Parting Words of Advice)
+
+- Architecture katas: https://oreil.ly/EPop7
+  - Practice exercises from the authors, on the book's companion website. They are modelled on the examples in the book, and you use them to practise designing an architecture. There is no answer guide, because architecture has no right or wrong answers, only trade-offs. When you work through one, write down why you chose a design as well as what it looks like.
