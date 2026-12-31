@@ -89,3 +89,4 @@ For example, with the [Going, Going, Gone diagram](going-going-gone.md) (my own 
 
 - Architecture katas: https://oreil.ly/EPop7
   - Practice exercises from the authors, on the book's companion website. They are modelled on the examples in the book, and you use them to practise designing an architecture. There is no answer guide, because architecture has no right or wrong answers, only trade-offs. When you work through one, write down why you chose a design as well as what it looks like.
+  - The site describes them as an exercise for groups of 3 to 5 people. Each group gets a project, asks questions to find the missing requirements, sketches a solution, and then presents it to the other groups. The page has the rules, a list of katas, and a button that picks one at random.
